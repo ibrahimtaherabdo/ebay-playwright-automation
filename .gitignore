@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+chrome-profile/
+chrome-debug-profile/
+edge-profile/
+.last-run.json
+homepage-debug.png
